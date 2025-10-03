@@ -1,4 +1,4 @@
-# Deep Work — Principles by Cal Newport  
+# Deep Work  Principles by Cal Newport  
 
 Cal Newport’s *Deep Work* is a powerful guide on how to sharpen your focus, train your brain to think at a higher level, and accomplish meaningful work in a distracted world. The book emphasizes that deep, focused work is a **superpower** in today’s economy, and outlines several principles to help us cultivate this ability.  
 
